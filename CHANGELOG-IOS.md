@@ -1,4 +1,11 @@
 # Changelog
+## Version 7.8.1 (Dec 7, 2026)
+- Stability Improvements
+
+## Version 7.8.0 (Nov 10, 2026)
+- Stability Improvements
+- Embedded Browser Support
+
 ## Version 7.7.8 (Sep 30, 2026)
 - Bug Fixes
 - Stability Improvements
